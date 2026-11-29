@@ -2,7 +2,7 @@
 
 @section('title', 'Books by SJ Treven | Fiction and Literary Nonfiction')
 @section('meta_title', 'Books by SJ Treven | Fiction and Literary Nonfiction')
-@section('meta_description', 'Browse all books by author SJ Treven: He Never Said a Word, The Legend of Ndike, The Human Reset, and Connected but Lonely. Read each book’s synopsis and status.')
+@section('meta_description', 'Browse books by SJ Treven. Read the synopses for He Never Said a Word and The Legend of Ndike.')
 @section('og_title', 'Books by SJ Treven')
 @section('og_description', 'A collection of literary works exploring human experience, resilience, and connection.')
 @section('twitter_title', 'Books by SJ Treven')
@@ -158,139 +158,6 @@
                             </p>
                             <p class="font-light">
                                 The Legend of Ndike is a bold middle-grade fantasy about voice, justice, and the power of truth, designed to grow with its readers and resonate worldwide.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- The Human Reset - COMING SOON -->
-            <article 
-                x-data="{ synopsisOpen: false }"
-                x-intersect="synopsisOpen = false"
-                class="book-card bg-white/90 rounded-lg shadow-xl border-2 border-gray-900/10 overflow-hidden animate-fade-in-up"
-                style="animation-delay: 0.3s"
-            >
-                <div class="p-6 sm:p-8 lg:p-10">
-                    <div class="mb-6">
-                        <img 
-                            src="{{ asset('uploads/humanReset.jpeg') }}" 
-                            alt="The Human Reset book cover"
-                            class="book-cover w-full max-w-[280px] mx-auto shadow-2xl mb-6"
-                            loading="lazy"
-                        >
-                        <div class="text-center mb-4">
-                            <h2 class="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 mb-3 leading-tight">
-                                <a href="{{ route('books.show', 'the-human-reset') }}" class="hover:underline underline-offset-4">The Human Reset</a>
-                            </h2>
-                            <span class="inline-block text-[10px] sm:text-xs font-bold uppercase tracking-widest text-gray-600 border-2 border-gray-400 bg-white px-4 py-2 rounded-full">
-                                Coming Soon
-                            </span>
-                        </div>
-                    </div>
-                    
-                    <div class="text-gray-800 leading-relaxed">
-                        <p class="mb-5 font-medium text-base sm:text-lg">
-                            The Human Reset is a call to a world that has confused exhaustion with success and productivity with human worth.
-                        </p>
-                        
-                        <button 
-                            @click="synopsisOpen = !synopsisOpen"
-                            class="font-sans text-sm font-semibold text-gray-900 hover:text-gray-700 underline underline-offset-4 transition-all duration-300 hover:scale-105 mb-4"
-                        >
-                            <span x-show="!synopsisOpen">Read full synopsis</span>
-                            <span x-show="synopsisOpen">Close synopsis</span>
-                        </button>
-                        
-                        <div 
-                            x-show="synopsisOpen"
-                            x-transition:enter="transition ease-out duration-500"
-                            x-transition:enter-start="opacity-0 translate-y-2"
-                            x-transition:enter-end="opacity-100 translate-y-0"
-                            x-transition:leave="transition ease-in duration-300"
-                            x-transition:leave-start="opacity-100 translate-y-0"
-                            x-transition:leave-end="opacity-0 translate-y-2"
-                            class="space-y-4 pt-6 border-t-2 border-gray-900/20 text-sm sm:text-base"
-                        >
-                            <p class="font-medium">
-                                Burnout is no longer an individual problem. It is the predictable outcome of a system that rewards overwork, glorifies hustle, and treats rest as weakness. This book challenges the belief that burnout is a personal failure and reframes it as a system failure.
-                            </p>
-                            <p class="font-light">
-                                At the center of this crisis is an addiction to productivity. Achievement and constant busyness activate the brain's reward system, slowly turning ambition into identity. Sleep stops restoring. Creativity fades. Relationships suffer. Life becomes performance rather than experience.
-                            </p>
-                            <p class="font-light">
-                                The book exposes how burnout hides behind competence, perfectionism, and success. Promotions and achievements often increase pressure instead of peace, trapping people on a ladder where the goalposts never stop moving.
-                            </p>
-                            <p class="font-light">
-                                Ultimately, The Human Reset offers a path back to humanity. One where rest is required, worth is not tied to output, and success includes health, presence, and meaning.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Connected but Lonely - COMING SOON -->
-            <article 
-                x-data="{ synopsisOpen: false }"
-                x-intersect="synopsisOpen = false"
-                class="book-card bg-white/90 rounded-lg shadow-xl border-2 border-gray-900/10 overflow-hidden animate-fade-in-up"
-                style="animation-delay: 0.4s"
-            >
-                <div class="p-6 sm:p-8 lg:p-10">
-                    <div class="mb-6">
-                        <img 
-                            src="{{ asset('uploads/connectedButLonely.jpeg') }}" 
-                            alt="Connected but Lonely book cover"
-                            class="book-cover w-full max-w-[280px] mx-auto shadow-2xl mb-6"
-                            loading="lazy"
-                        >
-                        <div class="text-center mb-4">
-                            <h2 class="text-2xl lg:text-3xl font-light text-gray-900 mb-2 leading-tight">
-                                <a href="{{ route('books.show', 'connected-but-lonely') }}" class="hover:underline underline-offset-4">Connected but Lonely</a>
-                            </h2>
-                            <p class="text-sm text-gray-500 font-light italic mb-3">
-                                Why You Feel Alone and How to Truly Belong
-                            </p>
-                            <span class="inline-block text-[10px] sm:text-xs font-bold uppercase tracking-widest text-gray-600 border-2 border-gray-400 bg-white px-4 py-2 rounded-full">
-                                Coming Soon
-                            </span>
-                        </div>
-                    </div>
-                    
-                    <div class="text-gray-800 leading-relaxed">
-                        <p class="mb-5 font-medium text-base sm:text-lg">
-                            Connected but Lonely: Why You Feel Alone and How to Truly Belong is a powerful exploration of one of the quietest epidemics of our time: loneliness in an age of constant connection.
-                        </p>
-                        
-                        <button 
-                            @click="synopsisOpen = !synopsisOpen"
-                            class="font-sans text-sm font-semibold text-gray-900 hover:text-gray-700 underline underline-offset-4 transition-all duration-300 hover:scale-105 mb-4"
-                        >
-                            <span x-show="!synopsisOpen">Read full synopsis</span>
-                            <span x-show="synopsisOpen">Close synopsis</span>
-                        </button>
-                        
-                        <div 
-                            x-show="synopsisOpen"
-                            x-transition:enter="transition ease-out duration-500"
-                            x-transition:enter-start="opacity-0 translate-y-2"
-                            x-transition:enter-end="opacity-100 translate-y-0"
-                            x-transition:leave="transition ease-in duration-300"
-                            x-transition:leave-start="opacity-100 translate-y-0"
-                            x-transition:leave-end="opacity-0 translate-y-2"
-                            class="space-y-4 pt-6 border-t-2 border-gray-900/20 text-sm sm:text-base"
-                        >
-                            <p class="font-medium">
-                                We live in a world where we are always online, always reachable, always surrounded by voices yet so many of us feel unseen, unheard, and deeply alone. Through psychological insight, emotional storytelling, and honest reflection, this book unpacks why modern connection often leaves us emptier than before, and why belonging cannot be built on likes, messages, or surface-level interactions.
-                            </p>
-                            <p class="font-light">
-                                S.J. TreveN takes the reader on a transformative journey, examining how technology, social expectations, comparison, trauma, and unspoken emotional needs fracture our sense of self and disconnect us from others. More importantly, the book shows that loneliness is not a personal failure, but a human signal: a call to return to authenticity, vulnerability, and meaningful connection.
-                            </p>
-                            <p class="font-light">
-                                This is not a book about "fixing" yourself. It is a book about remembering who you are, understanding why you feel the way you do, and learning how to create relationships, starting with yourself, that are rooted in truth, presence, and genuine belonging.
-                            </p>
-                            <p class="font-light">
-                                For anyone who has ever felt alone in a crowded room, invisible online, or disconnected despite being surrounded by people, Connected but Lonely offers clarity, compassion, and a path back to feeling truly seen.
                             </p>
                         </div>
                     </div>
