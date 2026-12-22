@@ -35,7 +35,10 @@
                 @if ($book['subtitle'])
                     <p class="text-xl sm:text-2xl text-gray-800 mb-5">{{ $book['subtitle'] }}</p>
                 @endif
-                <p class="inline-block mb-6 text-xs font-bold uppercase tracking-widest text-gray-900 border-2 border-gray-900 bg-yellow-200 px-4 py-2 rounded-full">{{ $book['status'] }}</p>
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3 mb-6">
+                    <span class="inline-block text-xs font-bold uppercase tracking-widest text-gray-900 border-2 border-gray-900 bg-yellow-200 px-4 py-2 rounded-full">{{ $book['status'] }}</span>
+                    @includeWhen($slug === 'he-never-said-a-word', 'books.he-never-said-a-word-purchase-link')
+                </div>
                 <p class="text-lg leading-relaxed text-gray-800">{{ $book['intro'] }}</p>
 
                 <div class="mt-7 flex flex-wrap gap-2" aria-label="Book topics">

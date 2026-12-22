@@ -95,6 +95,6 @@ class BookController extends Controller
             ],
         ];
 
-        return view('books.show', compact('book'));
+        return view('books.show', compact('book', 'slug'));
     }
 }

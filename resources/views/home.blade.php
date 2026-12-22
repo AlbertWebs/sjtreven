@@ -52,7 +52,7 @@
                                 <span class="inline-block text-[10px] sm:text-xs font-bold uppercase tracking-widest text-gray-900 border-2 border-gray-900 bg-yellow-200 px-4 py-2 rounded-full">
                                     Out Now
                                 </span>
-                               
+                                @include('books.he-never-said-a-word-purchase-link')
                             </div>
                         </div>
                     </div>
