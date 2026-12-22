@@ -68,6 +68,10 @@ class BookController extends Controller
         abort_unless(isset(self::BOOKS[$slug]), 404);
 
         $book = self::BOOKS[$slug];
+        if ($book['status'] !== 'Out now') {
+            return redirect()->route('home');
+        }
+
         $book['url'] = 'https://www.sjtreven.com/books/'.$slug;
         $book['image_url'] = 'https://www.sjtreven.com/'.ltrim($book['image'], '/');
         $book['schema'] = [
