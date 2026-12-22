@@ -2,7 +2,7 @@
 
 @section('title', 'About SJ Treven | Author Biography')
 @section('meta_title', 'About SJ Treven - Author Biography')
-@section('meta_description', 'Meet SJ Treven, author of He Never Said a Word and The Legend of Ndike, with forthcoming books The Human Reset and Connected but Lonely.')
+@section('meta_description', 'Meet SJ Treven, author of He Never Said a Word and The Legend of Ndike.')
 @section('og_title', 'About SJ Treven - Author')
 @section('og_description', 'SJ Treven is a writer who explores the quiet spaces between words, where meaning lives and stories breathe.')
 @section('twitter_title', 'About SJ Treven - Author')
@@ -33,10 +33,8 @@
                 </p>
 
                 <p class="font-medium">
-                    Explore <a class="font-semibold underline underline-offset-4" href="{{ route('books.show', 'he-never-said-a-word') }}">He Never Said a Word</a>,
-                    <a class="font-semibold underline underline-offset-4" href="{{ route('books.show', 'the-legend-of-ndike') }}">The Legend of Ndike</a>,
-                    <a class="font-semibold underline underline-offset-4" href="{{ route('books.show', 'the-human-reset') }}">The Human Reset</a>, and
-                    <a class="font-semibold underline underline-offset-4" href="{{ route('books.show', 'connected-but-lonely') }}">Connected but Lonely</a>.
+                    Explore <a class="font-semibold underline underline-offset-4" href="{{ route('books.show', 'he-never-said-a-word') }}">He Never Said a Word</a> and
+                    <a class="font-semibold underline underline-offset-4" href="{{ route('books.show', 'the-legend-of-ndike') }}">The Legend of Ndike</a>.
                     <a class="font-semibold underline underline-offset-4" href="{{ route('books') }}">Browse all books by SJ Treven</a>.
                 </p>
                 
